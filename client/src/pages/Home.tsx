@@ -90,6 +90,25 @@ export default function Home() {
         </div>
       </div>
 
+      {/* Video Section */}
+      <div className="container mx-auto px-4 py-12">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-2xl font-bold text-center mb-6 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 dark:from-blue-400 dark:via-purple-400 dark:to-pink-400 bg-clip-text text-transparent">
+            Video: La Historia del Internet
+          </h2>
+          <div className="relative rounded-2xl overflow-hidden shadow-2xl ring-1 ring-border">
+            <video
+              autoPlay
+              loop
+              muted
+              playsInline
+              className="w-full aspect-video object-cover"
+              src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            />
+          </div>
+        </div>
+      </div>
+
       {/* Category Filter */}
       <div className="container mx-auto px-4 py-12">
         <div className="flex flex-wrap gap-2 justify-center">
