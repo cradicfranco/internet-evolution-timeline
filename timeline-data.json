@@ -31,7 +31,7 @@
       "description": "Primera conexión exitosa entre UCLA y Stanford. Se unen 4 universidades más. Nace ARPANET, la precursora de Internet.",
       "category": "foundations",
       "color": "from-green-600 to-green-400",
-      "image": "https://d2xsxph8kpxj0f.cloudfront.net/310419663032062541/bGBXytKcgoSQ6AUBr3bfbh/arpanet-era-6xyRDVLSnNyYqWoJpMdhwa.webp"
+      "image": "/images/arpanet-era.png"
     },
     {
       "id": 5,
@@ -64,7 +64,7 @@
       "description": "En el CERN, Tim Berners-Lee crea HTML, HTTP y el primer navegador web. Estos son la base para crear páginas web. Se conectan 100,000 computadoras.",
       "category": "web",
       "color": "from-purple-600 to-purple-400",
-      "image": "https://d2xsxph8kpxj0f.cloudfront.net/310419663032062541/bGBXytKcgoSQ6AUBr3bfbh/web-revolution-SqkPDgfovccRWPpvDYQjsR.webp"
+      "image": "/images/web-revolution.png"
     },
     {
       "id": 9,
@@ -81,7 +81,7 @@
       "description": "Lanzamiento de NCSA Mosaic, el primer navegador gráfico. Internet se vuelve accesible para usuarios sin conocimientos técnicos. Se conecta 1 millón de computadoras.",
       "category": "browsers",
       "color": "from-rose-600 to-rose-400",
-      "image": "https://d2xsxph8kpxj0f.cloudfront.net/310419663032062541/bGBXytKcgoSQ6AUBr3bfbh/mosaic-browser-CA3D4c2Dud6EDNsJtkBPxZ.webp"
+      "image": "/images/mosaic-browser.png"
     },
     {
       "id": 11,
@@ -138,7 +138,7 @@
       "description": "La inteligencia artificial, IoT, Big Data y tecnologías emergentes transforman Internet en un ecosistema inteligente, conectado y omnipresente.",
       "category": "future",
       "color": "from-purple-600 to-pink-400",
-      "image": "https://d2xsxph8kpxj0f.cloudfront.net/310419663032062541/bGBXytKcgoSQ6AUBr3bfbh/modern-internet-L8SHNXEfZyGBMZb8MMS9d.webp"
+      "image": "/images/modern-internet.png"
     }
   ],
   "categories": {
