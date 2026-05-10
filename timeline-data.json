@@ -1,0 +1,155 @@
+{
+  "timeline": [
+    {
+      "id": 1,
+      "year": 1957,
+      "title": "Lanzamiento del Sputnik I",
+      "description": "La URSS lanza el primer satélite al espacio, iniciando la carrera espacial durante la Guerra Fría. Esto impulsa a Estados Unidos a crear ARPA.",
+      "category": "origins",
+      "color": "from-red-600 to-red-400"
+    },
+    {
+      "id": 2,
+      "year": 1958,
+      "title": "Creación de ARPA",
+      "description": "Se funda la Advanced Research Projects Agency, dependiente del Departamento de Defensa estadounidense, con el objetivo de crear una red de computadoras.",
+      "category": "origins",
+      "color": "from-orange-600 to-orange-400"
+    },
+    {
+      "id": 3,
+      "year": 1961,
+      "title": "Teoría de Conmutación de Paquetes",
+      "description": "Leonard Kleinrock publica la teoría de conmutación de paquetes desde el MIT, dividiendo la información en bloques pequeños para facilitar la transmisión.",
+      "category": "foundations",
+      "color": "from-yellow-600 to-yellow-400"
+    },
+    {
+      "id": 4,
+      "year": 1969,
+      "title": "Nace ARPANET",
+      "description": "Primera conexión exitosa entre UCLA y Stanford. Se unen 4 universidades más. Nace ARPANET, la precursora de Internet.",
+      "category": "foundations",
+      "color": "from-green-600 to-green-400",
+      "image": "https://d2xsxph8kpxj0f.cloudfront.net/310419663032062541/bGBXytKcgoSQ6AUBr3bfbh/arpanet-era-6xyRDVLSnNyYqWoJpMdhwa.webp"
+    },
+    {
+      "id": 5,
+      "year": 1971,
+      "title": "Primer Correo Electrónico",
+      "description": "Ray Tomlinson envía el primer correo electrónico. ARPANET conecta 23 computadoras. Se introduce el protocolo SNDMSG.",
+      "category": "foundations",
+      "color": "from-cyan-600 to-cyan-400"
+    },
+    {
+      "id": 6,
+      "year": 1981,
+      "title": "Definición de TCP/IP",
+      "description": "Se define el protocolo TCP/IP como estándar de comunicación. Se acuña oficialmente el término 'Internet'.",
+      "category": "protocols",
+      "color": "from-blue-600 to-blue-400"
+    },
+    {
+      "id": 7,
+      "year": 1983,
+      "title": "ARPANET se convierte en Internet",
+      "description": "El Departamento de Defensa incorpora TCP/IP en su red. ARPANET Internet pasa a llamarse simplemente Internet. Se crea el primer servidor de nombres (DNS).",
+      "category": "protocols",
+      "color": "from-indigo-600 to-indigo-400"
+    },
+    {
+      "id": 8,
+      "year": 1989,
+      "title": "Tim Berners-Lee y la World Wide Web",
+      "description": "En el CERN, Tim Berners-Lee crea HTML, HTTP y el primer navegador web. Estos son la base para crear páginas web. Se conectan 100,000 computadoras.",
+      "category": "web",
+      "color": "from-purple-600 to-purple-400",
+      "image": "https://d2xsxph8kpxj0f.cloudfront.net/310419663032062541/bGBXytKcgoSQ6AUBr3bfbh/web-revolution-SqkPDgfovccRWPpvDYQjsR.webp"
+    },
+    {
+      "id": 9,
+      "year": 1991,
+      "title": "World Wide Web Abierta al Público",
+      "description": "La primera página web se publica públicamente. Surge el primer buscador (Gopher), se crea la primera webcam y se estandariza el formato MP3.",
+      "category": "web",
+      "color": "from-pink-600 to-pink-400"
+    },
+    {
+      "id": 10,
+      "year": 1993,
+      "title": "Navegador Mosaic",
+      "description": "Lanzamiento de NCSA Mosaic, el primer navegador gráfico. Internet se vuelve accesible para usuarios sin conocimientos técnicos. Se conecta 1 millón de computadoras.",
+      "category": "browsers",
+      "color": "from-rose-600 to-rose-400",
+      "image": "https://d2xsxph8kpxj0f.cloudfront.net/310419663032062541/bGBXytKcgoSQ6AUBr3bfbh/mosaic-browser-CA3D4c2Dud6EDNsJtkBPxZ.webp"
+    },
+    {
+      "id": 11,
+      "year": 1996,
+      "title": "Primer Webmail: HoTMaiL",
+      "description": "Nace HoTMaiL, el primer servicio de correo electrónico completamente online. Sus mayúsculas honran el estándar HTML.",
+      "category": "services",
+      "color": "from-red-500 to-pink-500"
+    },
+    {
+      "id": 12,
+      "year": 1998,
+      "title": "Nacimiento de Google",
+      "description": "Google revoluciona la forma de buscar en Internet. Se convierte rápidamente en el buscador dominante y cambia la forma en que millones acceden a la información.",
+      "category": "services",
+      "color": "from-blue-500 to-cyan-500"
+    },
+    {
+      "id": 13,
+      "year": 2004,
+      "title": "Era de Redes Sociales",
+      "description": "Facebook se abre al público. Comienza la era de las redes sociales que transformarán la comunicación y la interacción social.",
+      "category": "social",
+      "color": "from-blue-600 to-blue-400"
+    },
+    {
+      "id": 14,
+      "year": 2005,
+      "title": "Hito de Mil Millones",
+      "description": "Internet alcanza 1,000 millones de usuarios. YouTube es creado, revolucionando el consumo de video en línea.",
+      "category": "social",
+      "color": "from-red-600 to-red-400"
+    },
+    {
+      "id": 15,
+      "year": 2007,
+      "title": "Web Móvil",
+      "description": "Aparición del iPhone. Comienza la era de la web móvil, transformando cómo accedemos a Internet desde dispositivos portátiles.",
+      "category": "mobile",
+      "color": "from-gray-600 to-gray-400"
+    },
+    {
+      "id": 16,
+      "year": 2009,
+      "title": "Mensajería Instantánea Móvil",
+      "description": "Nace WhatsApp, revolucionando la comunicación móvil con mensajería instantánea accesible y económica.",
+      "category": "mobile",
+      "color": "from-green-600 to-green-400"
+    },
+    {
+      "id": 17,
+      "year": 2026,
+      "title": "Internet Inteligente",
+      "description": "La inteligencia artificial, IoT, Big Data y tecnologías emergentes transforman Internet en un ecosistema inteligente, conectado y omnipresente.",
+      "category": "future",
+      "color": "from-purple-600 to-pink-400",
+      "image": "https://d2xsxph8kpxj0f.cloudfront.net/310419663032062541/bGBXytKcgoSQ6AUBr3bfbh/modern-internet-L8SHNXEfZyGBMZb8MMS9d.webp"
+    }
+  ],
+  "categories": {
+    "origins": "Orígenes",
+    "foundations": "Fundamentos",
+    "protocols": "Protocolos",
+    "web": "World Wide Web",
+    "browsers": "Navegadores",
+    "services": "Servicios",
+    "social": "Redes Sociales",
+    "mobile": "Era Móvil",
+    "future": "Futuro"
+  }
+}
